@@ -1,6 +1,6 @@
 # Project videos
 
-Walkthrough videos of my projects, about three minutes each, narrated by an AI voice.
+Walkthrough videos of my projects, one to three minutes each, narrated by an AI voice.
 
 **[Watch them all](https://sreechakra180.github.io/project-videos/)**
 
@@ -42,3 +42,13 @@ Walkthrough videos of my projects, about three minutes each, narrated by an AI v
 | Wikipedia Chat | [3:11](https://sreechakra180.github.io/project-videos/wikipedia-chat/) | [wikipedia-chat](https://github.com/sreechakra180/wikipedia-chat) |
 | EmoPet | [2:49](https://sreechakra180.github.io/project-videos/emopet/) | [emopet](https://github.com/sreechakra180/emopet) |
 | Coder Tasks Module | [2:59](https://sreechakra180.github.io/project-videos/amazon-q-mudlet/) | [amazon-q-mudlet](https://github.com/sreechakra180/amazon-q-mudlet) |
+| Ternary BitNet AI Engine | [0:56](https://sreechakra180.github.io/project-videos/ternary-bitnet-engine/) | [ternary-bitnet-engine](https://github.com/sreechakra180/ternary-bitnet-engine) |
+| Formally Verified FIFOs and Arbiter | [1:00](https://sreechakra180.github.io/project-videos/formal-fifo-arbiter/) | [formal-fifo-arbiter](https://github.com/sreechakra180/formal-fifo-arbiter) |
+| Multi-PDK ASIC Flow | [0:53](https://sreechakra180.github.io/project-videos/multi-pdk-asic-flow/) | [multi-pdk-asic-flow](https://github.com/sreechakra180/multi-pdk-asic-flow) |
+| INT8 Systolic CNN Accelerator | [0:59](https://sreechakra180.github.io/project-videos/int8-systolic-cnn-accelerator/) | [int8-systolic-cnn-accelerator](https://github.com/sreechakra180/int8-systolic-cnn-accelerator) |
+| Wireless Channel Lab | [0:45](https://sreechakra180.github.io/project-videos/wireless-channel-lab/) | [wireless-channel-lab](https://github.com/sreechakra180/wireless-channel-lab) |
+| GNU Radio Ray-Traced Channel | [0:56](https://sreechakra180.github.io/project-videos/gnuradio-rt-channel/) | [gnuradio-rt-channel](https://github.com/sreechakra180/gnuradio-rt-channel) |
+| Motor Control Firmware CI | [1:06](https://sreechakra180.github.io/project-videos/motor-firmware-ci/) | [motor-firmware-ci](https://github.com/sreechakra180/motor-firmware-ci) |
+| Sensorless Robot Force Sensing | [0:56](https://sreechakra180.github.io/project-videos/sensorless-robot-arm/) | [sensorless-robot-arm](https://github.com/sreechakra180/sensorless-robot-arm) |
+| SKY130 Analog Sweep Suite | [1:01](https://sreechakra180.github.io/project-videos/sky130-analog-sweeps/) | [sky130-analog-sweeps](https://github.com/sreechakra180/sky130-analog-sweeps) |
+| Buck Converter Design Suite | [1:05](https://sreechakra180.github.io/project-videos/buck-converter-suite/) | [buck-converter-suite](https://github.com/sreechakra180/buck-converter-suite) |
